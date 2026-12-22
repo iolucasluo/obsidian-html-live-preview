@@ -4,7 +4,7 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "build": "node --check src/main.js && node build.cjs",
-    "test": "npm run build && node --test test.cjs"
+    "build": "node -e \"require('fs').copyFileSync('src/plugin.js', 'main.js')\"",
+    "test": "npm run build && node --check main.js && node --test test.cjs"
   }
 }

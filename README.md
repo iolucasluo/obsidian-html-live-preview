@@ -44,7 +44,7 @@ Use self-contained inline scripts and styles. Remote libraries, network requests
 
 ## Development
 
-Run `npm ci` and `npm run build` from the repository root. The dependency-free build checks the syntax and version, then copies `src/main.js` to `main.js` without minification. Run `npm test` to check fence registration, script consent and insertion. Test both view modes with [examples.md](examples.md) before releasing. Licensed under MIT.
+Run `npm ci` and `npm run build` from the repository root. The dependency-free build copies `src/plugin.js` to `main.js` without minification. Run `npm test` to check fence registration, script consent and insertion. Test both view modes with [examples.md](examples.md) before releasing. Licensed under MIT.
 
 ## Verify a release
 

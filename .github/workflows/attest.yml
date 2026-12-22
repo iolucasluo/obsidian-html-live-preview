@@ -28,7 +28,7 @@ jobs:
         run: |
           npm ci --ignore-scripts
           npm test
-          cmp src/main.js main.js
+          cmp src/plugin.js main.js
       - name: Match release assets to the build
         if: github.event_name != 'push'
         env:
