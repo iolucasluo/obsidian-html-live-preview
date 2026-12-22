@@ -45,3 +45,14 @@ Use self-contained inline scripts and styles. Remote libraries, network requests
 ## Development
 
 The release file is the readable source. Run `node --test test.cjs` to check fence registration, script consent and insertion. Test both view modes with [examples.md](examples.md) before releasing. Licensed under MIT.
+
+## Verify a release
+
+This plugin ships readable source directly. The [provenance workflow](.github/workflows/attest.yml) checks the files against both the release tag and the downloaded assets before creating GitHub attestations. After downloading the files, use the GitHub CLI in their directory.
+
+```sh
+gh attestation verify main.js --repo iolucasluo/obsidian-html-live-preview
+gh attestation verify manifest.json --repo iolucasluo/obsidian-html-live-preview
+```
+
+For 1.3.0 the workflow runs from the default branch because the original tag predates the workflow. Later published releases run from their release tag.
