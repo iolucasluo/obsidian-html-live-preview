@@ -1,0 +1,10 @@
+{
+  "id": "inline-html-preview",
+  "name": "HTML Live Preview",
+  "version": "1.3.0",
+  "minAppVersion": "1.8.0",
+  "description": "Render HTML, CSS, SVG and sandboxed JavaScript code blocks inline in notes, with resizable and fullscreen previews.",
+  "author": "iolucasluo",
+  "authorUrl": "https://github.com/iolucasluo",
+  "isDesktopOnly": true
+}
